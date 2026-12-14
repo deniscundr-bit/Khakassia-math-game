@@ -1,0 +1,1178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Математика и культура Хакасии</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Ruslan+Display&family=Cormorant+Garamond:wght@500;600;700&family=Forum&display=swap');
+:root {
+  --gold: #e5c27b;
+  --cream: #f3e7c7;
+  --ink: #191711;
+  --green: #182b22;
+  --brown: #3b2517;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #101914;
+  color: var(--cream);
+}
+body { font-family: 'Forum', serif; }
+button { font: inherit; color: inherit; cursor: pointer; }
+
+.screen {
+  position: absolute;
+  inset: 0;
+  display: none;
+  overflow: hidden;
+}
+.screen.active { display: flex; }
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: saturate(.78);
+  transform: scale(1.02);
+}
+.bg:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(8,13,10,.82), rgba(8,13,10,.28) 55%, rgba(8,13,10,.55)),
+              linear-gradient(0deg, rgba(7,12,9,.72), transparent 55%);
+}
+
+.menu-bg { background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJzIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMxMzJjM2IiLz48c3RvcCBvZmZzZXQ9Ii41OCIgc3RvcC1jb2xvcj0iI2MyOGM1NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2YwY2E4NSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM2NTcxNGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxYjJjMjAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGZpbGw9InVybCgjcykiLz48Y2lyY2xlIGN4PSIxMjYwIiBjeT0iMjEwIiByPSI5NSIgZmlsbD0iI2YzZDlhMSIgb3BhY2l0eT0iLjgiLz48cGF0aCBkPSJNMCA1MjAgMTgwIDMwMCAzMjAgNDcwIDUzMCAyNDAgNzIwIDUxMCA5MDAgMjYwIDExMTAgNDkwIDEzMzAgMjgwIDE2MDAgNTEwVjkwMEgwWiIgZmlsbD0iIzI2M2U0MyIvPjxwYXRoIGQ9Ik0wIDYxMCAyMzAgNDQwIDQyMCA1NjAgNzAwIDM3MCA5MDAgNTcwIDExNjAgNDEwIDE0MDAgNTkwIDE2MDAgNDUwVjkwMEgwWiIgZmlsbD0iIzM1NGQzZSIvPjxwYXRoIGQ9Ik0wIDY1MFEzMDAgNTYwIDYwMCA2NTBUMTIwMCA2MjBUMTYwMCA2NjBWOTAwSDBaIiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTTgwIDkwMHYtMTkwbC01NS05MCA0MCAwLTYwLTkwIDU1IDAtNzAtMTAwIDE0MCAwLTcwIDEwMCA1NSAwLTYwIDkwIDQ1IDAtNTUgOTB2MTkwWiIgZmlsbD0iIzEwMjMxYiIvPjxwYXRoIGQ9Ik0yMzAgOTAwdi0xOTBsLTU1LTkwIDQwIDAtNjAtOTAgNTUgMC03MC0xMDAgMTQwIDAtNzAgMTAwIDU1IDAtNjAgOTAgNDUgMC01NSA5MHYxOTBaIiBmaWxsPSIjMTAyMzFiIi8+PHBhdGggZD0iTTQzMCA5MDB2LTE5MGwtNTUtOTAgNDAgMC02MC05MCA1NSAwLTcwLTEwMCAxNDAgMC03MCAxMDAgNTUgMC02MCA5MCA0NSAwLTU1IDkwdjE5MFoiIGZpbGw9IiMxMDIzMWIiLz48cGF0aCBkPSJNNjcwIDkwMHYtMTkwbC01NS05MCA0MCAwLTYwLTkwIDU1IDAtNzAtMTAwIDE0MCAwLTcwIDEwMCA1NSAwLTYwIDkwIDQ1IDAtNTUgOTB2MTkwWiIgZmlsbD0iIzEwMjMxYiIvPjxwYXRoIGQ9Ik05MDAgOTAwdi0xOTBsLTU1LTkwIDQwIDAtNjAtOTAgNTUgMC03MC0xMDAgMTQwIDAtNzAgMTAwIDU1IDAtNjAgOTAgNDUgMC01NSA5MHYxOTBaIiBmaWxsPSIjMTAyMzFiIi8+PHBhdGggZD0iTTExNTAgOTAwdi0xOTBsLTU1LTkwIDQwIDAtNjAtOTAgNTUgMC03MC0xMDAgMTQwIDAtNzAgMTAwIDU1IDAtNjAgOTAgNDUgMC01NSA5MHYxOTBaIiBmaWxsPSIjMTAyMzFiIi8+PHBhdGggZD0iTTEzODAgOTAwdi0xOTBsLTU1LTkwIDQwIDAtNjAtOTAgNTUgMC03MC0xMDAgMTQwIDAtNzAgMTAwIDU1IDAtNjAgOTAgNDUgMC01NSA5MHYxOTBaIiBmaWxsPSIjMTAyMzFiIi8+PHBhdGggZD0iTTE1NjAgOTAwdi0xOTBsLTU1LTkwIDQwIDAtNjAtOTAgNTUgMC03MC0xMDAgMTQwIDAtNzAgMTAwIDU1IDAtNjAgOTAgNDUgMC01NSA5MHYxOTBaIiBmaWxsPSIjMTAyMzFiIi8+PC9zdmc+'); }
+.game-bg { background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJzIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMxMzJjM2IiLz48c3RvcCBvZmZzZXQ9Ii41OCIgc3RvcC1jb2xvcj0iI2MyOGM1NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2YwY2E4NSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM2NTcxNGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxYjJjMjAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI5MDAiIGZpbGw9InVybCgjcykiLz48Y2lyY2xlIGN4PSIxMjYwIiBjeT0iMjEwIiByPSI5NSIgZmlsbD0iI2YzZDlhMSIgb3BhY2l0eT0iLjgiLz48cGF0aCBkPSJNMCA1MjAgMTgwIDMwMCAzMjAgNDcwIDUzMCAyNDAgNzIwIDUxMCA5MDAgMjYwIDExMTAgNDkwIDEzMzAgMjgwIDE2MDAgNTEwVjkwMEgwWiIgZmlsbD0iIzI2M2U0MyIvPjxwYXRoIGQ9Ik0wIDYxMCAyMzAgNDQwIDQyMCA1NjAgNzAwIDM3MCA5MDAgNTcwIDExNjAgNDEwIDE0MDAgNTkwIDE2MDAgNDUwVjkwMEgwWiIgZmlsbD0iIzM1NGQzZSIvPjxwYXRoIGQ9Ik0wIDY1MFEzMDAgNTYwIDYwMCA2NTBUMTIwMCA2MjBUMTYwMCA2NjBWOTAwSDBaIiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTTAgNjkwUTI4MCA1NjAgNTQwIDY5MFQxMTAwIDY1MFQxNjAwIDY5MFY5MDBIMFoiIGZpbGw9IiM4ODczNGIiLz48cGF0aCBkPSJNMCA3ODBRMzgwIDY1MCA4MDAgNzgwVDE2MDAgNzYwVjkwMEgwWiIgZmlsbD0iIzQwNTAzNSIvPjxnIGZpbGw9IiMyMDMxMjQiPjxwYXRoIGQ9Ik0xMzAgODkwIDQ1IDY1MGg2MEwyMCA1MDBoOTVMNDAgMzgwaDE1MEwxMjAgNTAwaDgwbC05MCAxNTBoNjBaIi8+PHBhdGggZD0iTTE0NjAgOTAwIDEzNTAgNjcwaDc1bC0xMDAtMTcwaDEwMGwtODAtMTMwaDE2MGwtMTAwIDEzMGg4MGwtOTAgMTcwaDYwWiIvPjwvZz48L3N2Zz4='); }
+
+/* Меню — без изменений структуры */
+.menu-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 5vh 7vw;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.brand {
+  font-family: 'Ruslan Display', cursive;
+  color: #e8c986;
+  font-size: clamp(34px, 5.5vw, 82px);
+  letter-spacing: 1px;
+  text-shadow: 0 4px 14px #000;
+  line-height: 1.04;
+  max-width: 720px;
+}
+.subtitle {
+  margin-top: 16px;
+  max-width: 520px;
+  color: #f4e7c6;
+  font-size: clamp(16px, 2vw, 25px);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 5vh;
+  width: min(330px, 90vw);
+}
+.menu-btn {
+  background: linear-gradient(100deg, #392819dd, #211c15e8);
+  border: 1px solid #d6b66f;
+  border-radius: 4px;
+  padding: 15px 25px;
+  text-align: left;
+  font-size: clamp(18px, 2vw, 25px);
+  letter-spacing: 2px;
+  box-shadow: 0 6px 20px #0006;
+  transition: .2s;
+}
+.menu-btn:before {
+  content: "✦";
+  color: var(--gold);
+  margin-right: 16px;
+}
+.menu-btn:hover {
+  transform: translateX(7px);
+  background: #72512e;
+}
+.corner {
+  position: absolute;
+  right: 3vw;
+  top: 3vh;
+  z-index: 3;
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #e3c88e;
+  opacity: .85;
+}
+.vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  box-shadow: inset 0 0 120px #0009;
+}
+
+.panel {
+  z-index: 3;
+  position: relative;
+  margin: auto;
+  width: min(1140px, 94vw);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #211b14f4, #302619f4);
+  border: 1px solid #c9a65e;
+  box-shadow: 0 20px 70px #0009;
+  padding: clamp(18px, 3vw, 36px);
+  border-radius: 8px;
+}
+.panel:before {
+  content: "ᚖ ᚖ ᚖ";
+  position: absolute;
+  right: 24px;
+  top: 12px;
+  color: #ad8850;
+  opacity: .5;
+  letter-spacing: 8px;
+}
+h2, h3 {
+  font-family: 'Ruslan Display', cursive;
+  color: var(--gold);
+  font-weight: 400;
+  margin: 0 0 10px;
+}
+h2 { font-size: clamp(26px, 3.8vw, 44px); }
+h3 { font-size: 24px; }
+p { font-size: 19px; line-height: 1.48; color: #eadbb8; }
+
+.btn {
+  border: 1px solid #c5a35e;
+  background: #45321e;
+  padding: 10px 20px;
+  border-radius: 3px;
+  font-size: 18px;
+  letter-spacing: 1px;
+  transition: .18s;
+}
+.btn:hover:not(:disabled) { background: #72512e; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn-danger { border-color: #9e4b3b; background: #4a231c; font-size: 15px; padding: 8px 14px; }
+.btn-danger:hover { background: #6b2f25; }
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.progress {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  align-items: center;
+  color: #e4c581;
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+.map-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.zone {
+  min-height: 150px;
+  border: 1px solid #9c7947;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-align: left;
+  padding: 16px;
+  transition: .2s;
+  box-shadow: inset 0 -110px 75px #120f0bd6;
+}
+.zone:hover { transform: translateY(-3px); border-color: #f1d28c; }
+.zone strong { font-family: 'Ruslan Display'; font-size: 24px; color: #f1d28c; }
+.zone span { font-size: 16px; color: #eadbb8; }
+.zone small { font-size: 14px; color: #cbb37d; margin-top: 3px; }
+.zone.done:after {
+  content: "✓";
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: #a5b477;
+  color: #172016;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.z1 { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="%2321160f"/><circle cx="400" cy="360" r="190" fill="%235c2a12" opacity="0.45"/><path d="M180 420 Q400 350 620 420 L580 460 Q400 410 220 460 Z" fill="%23472c1a"/><path d="M350 370 Q320 270 385 210 Q375 280 410 310 Q445 250 430 180 Q495 255 450 370 Z" fill="%23e87d25"/><path d="M375 370 Q365 300 405 260 Q435 305 420 370 Z" fill="%23f7cf68"/></svg>'); }
+.z2 { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="%231d2c28"/><path d="M0 370 Q400 320 800 370 V500 H0 Z" fill="%23394a30"/><path d="M210 380 L230 270 L400 185 L570 270 L590 380 Z" fill="%23d9cbb0" stroke="%236e5539" stroke-width="6"/><path d="M225 272 Q400 295 575 272" fill="none" stroke="%238c5a32" stroke-width="8"/><rect x="365" y="295" width="70" height="85" fill="%235c3a21" stroke="%23c9a65e" stroke-width="4"/></svg>'); }
+.z3 { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="%2326201a"/><path d="M120 450 L170 110 L420 80 L660 130 L700 450 Z" fill="%23594d3f" stroke="%23362e25" stroke-width="8"/><g stroke="%23e5c27b" stroke-width="6" fill="none" stroke-linecap="round"><path d="M260 240 Q320 170 390 230 M320 205 V310 M280 285 Q320 330 360 285"/><circle cx="500" cy="210" r="28"/><path d="M475 255 L525 255 L500 320 Z"/><path d="M230 360 Q400 330 570 360"/></g></svg>'); }
+.z4 { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="%23362216"/><rect x="30" y="30" width="740" height="440" fill="none" stroke="%23d9b875" stroke-width="10"/><g stroke="%23e5c27b" stroke-width="9" fill="none"><path d="M400 110 L470 180 L400 250 L330 180 Z"/><path d="M400 250 L470 320 L400 390 L330 320 Z"/><path d="M260 250 L330 180 M540 250 L470 180 M260 250 L330 320 M540 250 L470 320"/><circle cx="400" cy="250" r="22"/></g></svg>'); }
+.z5 { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="%23162624"/><path d="M0 360 Q280 290 540 350 T800 330 V500 H0 Z" fill="%23243b2c"/><path d="M160 110 Q270 250 160 390" fill="none" stroke="%23d6b66f" stroke-width="10"/><line x1="160" y1="110" x2="160" y2="390" stroke="%23f3e7c7" stroke-width="3"/><line x1="140" y1="250" x2="480" y2="250" stroke="%23e5c27b" stroke-width="5"/><polygon points="480,250 455,238 455,262" fill="%23e5c27b"/><circle cx="610" cy="250" r="65" fill="none" stroke="%23d6b66f" stroke-width="8"/><circle cx="610" cy="250" r="32" fill="none" stroke="%23e5c27b" stroke-width="6"/></svg>'); }
+.z6 { background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="%23292019"/><path d="M0 390 H800 V500 H0 Z" fill="%23473928"/><path d="M150 390 Q400 180 650 390 Z" fill="%236b5841"/><polygon points="180,390 195,280 225,285 230,390" fill="%238f7c5e"/><polygon points="570,390 580,260 615,265 620,390" fill="%238f7c5e"/><polygon points="380,390 390,310 415,310 420,390" fill="%237a684e"/></svg>'); }
+
+.game-area {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 22px;
+  align-items: start;
+}
+.art-card {
+  height: min(44vh, 360px);
+  border-radius: 6px;
+  border: 1px solid #b39257;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px;
+  box-shadow: inset 0 -130px 80px #140e08eb;
+}
+.lore-box {
+  position: relative;
+  z-index: 2;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #f3e7c7;
+  border-left: 3px solid var(--gold);
+  padding-left: 10px;
+}
+.question-step {
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: #cbb37d;
+  text-transform: uppercase;
+}
+.question {
+  font-size: clamp(19px, 2.2vw, 25px);
+  line-height: 1.38;
+  color: #f5e8ca;
+  margin: 8px 0 18px;
+}
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.answer {
+  background: #4a3420;
+  border: 1px solid #bd9958;
+  padding: 13px 14px;
+  border-radius: 4px;
+  font-size: 19px;
+  text-align: left;
+  transition: .18s;
+}
+.answer:hover:not(:disabled) { background: #76542f; }
+.answer.selected-hunt { background: #6e522c; border-color: #f5df9e; box-shadow: 0 0 10px #e5c27b55; }
+.answer.correct { background: #2f5c37; border-color: #8fd19a; }
+.answer.wrong { background: #79382d; border-color: #e08b7d; }
+
+.feedback {
+  min-height: 54px;
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  background: rgba(18, 14, 10, 0.55);
+  border-left: 3px solid var(--gold);
+  font-size: 18px;
+  line-height: 1.42;
+  color: #f3dc9f;
+}
+.feedback:empty { display: none; }
+
+.hud {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 18px;
+  color: #e8c57c;
+}
+.timer { font-size: 22px; color: #fff0c4; font-weight: bold; }
+
+.tile-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  min-height: 48px;
+  margin: 12px 0;
+}
+.tile {
+  background: #6b4c2b;
+  border: 1px solid #d6b66f;
+  padding: 10px 16px;
+  font-size: 19px;
+  border-radius: 4px;
+}
+.tile:disabled { opacity: 0.35; cursor: default; }
+.picked-chain {
+  padding: 8px 12px;
+  background: #1a140e;
+  border: 1px dashed #9c7947;
+  border-radius: 4px;
+  min-height: 44px;
+  font-size: 19px;
+  color: #f3dc9f;
+}
+
+.hunt-field {
+  height: 100px;
+  position: relative;
+  margin-top: 12px;
+  border: 1px dashed #7a5f37;
+  border-radius: 6px;
+  background: rgba(15, 22, 17, 0.45);
+  overflow: hidden;
+}
+.target {
+  position: absolute;
+  background: #d6b66f;
+  border: 3px solid #49331c;
+  border-radius: 50%;
+  width: 72px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  color: #21180e;
+  font-size: 28px;
+  box-shadow: 0 0 18px #f4d28c88;
+  animation: glide 3.4s ease-in-out infinite alternate;
+}
+@keyframes glide {
+  0% { left: 10%; top: 14px; }
+  100% { left: calc(88% - 72px); top: 14px; }
+}
+
+.final { text-align: center; }
+.big-mark { font-size: 72px; color: #d9bd7a; line-height: 1; }
+.ending-badge {
+  display: inline-block;
+  margin: 10px 0 6px;
+  padding: 6px 18px;
+  border: 1px solid var(--gold);
+  background: #3b2a19;
+  color: #f5df9e;
+  font-size: 20px;
+  letter-spacing: 1px;
+  border-radius: 4px;
+}
+.ending-stats {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+  font-size: 19px;
+  color: #e5c27b;
+}
+
+@media(max-width: 780px) {
+  .map-grid { grid-template-columns: repeat(2, 1fr); }
+  .game-area { grid-template-columns: 1fr; }
+  .art-card { height: 22vh; min-height: 150px; }
+  .panel { max-height: 95vh; }
+  .answers { grid-template-columns: 1fr; }
+  .menu-content { padding: 4vh 6vw; }
+  .brand { max-width: 90vw; }
+}
+@media(max-height: 520px) {
+  .menu-content { padding: 3vh 6vw; }
+  .menu-buttons { margin-top: 2vh; gap: 8px; }
+  .menu-btn { padding: 9px 18px; }
+  .panel { padding: 16px; }
+  .art-card { height: 28vh; }
+  .zone { min-height: 105px; }
+}
+</style>
+</head>
+<body>
+
+<section id="menu" class="screen active">
+  <div class="bg menu-bg"></div>
+  <div class="vignette"></div>
+  <div class="corner">МАТЕМАТИКА И КУЛЬТУРА</div>
+  <div class="menu-content">
+    <div class="brand">Математика<br>в Хакасии</div>
+    <div class="subtitle">Путешествие по древней земле</div>
+    <div class="menu-buttons">
+      <button class="menu-btn" onclick="showMap()">Начать</button>
+      <button class="menu-btn" onclick="about()">Об игре</button>
+      <button class="menu-btn" onclick="exitGame()">Выйти</button>
+    </div>
+  </div>
+</section>
+
+<section id="map" class="screen">
+  <div class="bg game-bg"></div>
+  <div class="vignette"></div>
+  <div class="panel">
+    <div class="topbar">
+      <div>
+        <h2>Путь по земле предков</h2>
+        <p style="margin:0">Пройди все шесть испытаний, объединяющих математику и традиции Хакасии.</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-danger" onclick="resetProgress()">Сбросить путь</button>
+        <button class="btn" onclick="goMenu()">⟵ Меню</button>
+      </div>
+    </div>
+    <div class="progress">
+      <span id="progressText">Пройдено: 0 / 6</span>
+      <span id="scoreText">✦ Очки: 0</span>
+      <span id="accText">Точность: 0%</span>
+    </div>
+    <div class="map-grid" id="zones"></div>
+  </div>
+</section>
+
+<section id="play" class="screen">
+  <div class="bg game-bg"></div>
+  <div class="vignette"></div>
+  <div class="panel">
+    <div class="topbar">
+      <div class="hud">
+        <span id="gameName"></span>
+        <span id="scoreHud">✦ 0</span>
+        <span id="timerHud" class="timer"></span>
+      </div>
+      <button class="btn" onclick="showMap()">⟵ Карта</button>
+    </div>
+    <div class="game-area">
+      <div id="art" class="art-card">
+        <div id="loreBox" class="lore-box"></div>
+      </div>
+      <div>
+        <div id="stepLabel" class="question-step"></div>
+        <div id="task" class="question"></div>
+        <div id="answers" class="answers"></div>
+        <div id="extra"></div>
+        <div id="feedback" class="feedback"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="info" class="screen">
+  <div class="bg menu-bg"></div>
+  <div class="vignette"></div>
+  <div class="panel">
+    <h2>Об игре</h2>
+    <p>«Математика в Хакасии» — познавательная игра на стыке математики и этнокультурного наследия Республики Хакасия. Каждая из шести локаций посвящена памятнику, ремеслу или традиции региона и предлагает решить понятные прикладные задачи.</p>
+    <p>В игре сочетаются разные механики: счёт на время у костра, расчёты площади и периметра традиционной юрты, вычисление объёмов каменных плит, расстановка дробей и процентов в хакасском орнаменте, решение уравнений на охоте и пропорции древних курганов.</p>
+    <p>От точности решений и набранных очков зависит итоговая концовка твоего путешествия!</p>
+    <button class="btn" onclick="goMenu()">⟵ Назад</button>
+  </div>
+</section>
+
+<section id="final" class="screen">
+  <div class="bg menu-bg"></div>
+  <div class="vignette"></div>
+  <div class="panel final">
+    <div id="finalMark" class="big-mark">✦</div>
+    <div id="endingBadge" class="ending-badge"></div>
+    <h2 id="finalTitle">Путь завершён</h2>
+    <p id="finalText" style="max-width:740px;margin:10px auto"></p>
+    <div id="finalStats" class="ending-stats"></div>
+    <div style="margin-top:18px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
+      <button class="btn" onclick="showMap()">Вернуться к карте</button>
+      <button class="btn btn-danger" onclick="resetProgress()">Пройти заново</button>
+      <button class="btn" onclick="goMenu()">В главное меню</button>
+    </div>
+  </div>
+</section>
+
+<script>
+const games = [
+  {
+    name: 'Талган',
+    topic: 'Арифметика и степени',
+    sub: 'Спокойный расчёт у очага',
+    lore: 'Талган — традиционное хакасское блюдо из обжаренных зёрен ячменя или пшеницы, перемолотых на ручной мельнице. Приготовление требует точной меры и аккуратного счёта.',
+    image: 'z1',
+    kind: 'talgan'
+  },
+  {
+    name: 'Юрта',
+    topic: 'Площадь и периметр',
+    sub: 'Размеры жилища и ковра',
+    lore: 'Хакасская юрта — сборное жилище с круглым или многоугольным основанием, деревянной решёткой (кереге) и войлочными коврами внутри.',
+    image: 'z2',
+    kind: 'test'
+  },
+  {
+    name: 'Петроглифы',
+    topic: 'Объёмы фигур',
+    sub: 'Каменные плиты и кубы',
+    lore: 'На скалах и каменных плитах Хакасии (Боярская, Сулекская писаницы) сохранились древние рисунки предков.',
+    image: 'z3',
+    kind: 'test'
+  },
+  {
+    name: 'Орнамент',
+    topic: 'Дроби и проценты',
+    sub: 'Порядок долей в узоре',
+    lore: 'Хакасский орнамент строится на симметрии и ритме: ромбы, полосы и узоры делят полотно на понятные доли.',
+    image: 'z4',
+    kind: 'sort'
+  },
+  {
+    name: 'Охота',
+    topic: 'Линейные уравнения',
+    sub: 'Находим x и попадаем в цель',
+    lore: 'Охота в лесах и степях Хакасии требовала внимания, выдержки и умения точно рассчитать расстояние и путь.',
+    image: 'z5',
+    kind: 'hunt'
+  },
+  {
+    name: 'Курган',
+    topic: 'Пропорции',
+    sub: 'Отношения и расчёт запасов',
+    lore: 'Древние курганы степной Хакасии — крупные земляные и каменные сооружения, связанные с историей и культурой края.',
+    image: 'z6',
+    kind: 'test'
+  }
+];
+
+const questions = [
+  // 1. Талган — Степени (спокойный темп, без ловушек)
+  [
+    {
+      q: 'Вычисли значение степени: 2³ + 5²',
+      a: ['16', '25', '33', '41'],
+      c: 2,
+      e: '2³ = 8 и 5² = 25. Складываем: 8 + 25 = 33.'
+    },
+    {
+      q: 'В амбар привезли 3⁴ кг зерна для талгана. Сколько это килограммов?',
+      a: ['12 кг', '27 кг', '64 кг', '81 кг'],
+      c: 3,
+      e: '3⁴ = 3 · 3 · 3 · 3 = 81 кг.'
+    },
+    {
+      q: 'Вычисли значение выражения: 10² − 2⁴',
+      a: ['84', '92', '96', '104'],
+      c: 0,
+      e: '10² = 100, а 2⁴ = 16. Вычитаем: 100 − 16 = 84.'
+    },
+    {
+      q: 'Для праздника обжарили 4³ порций талгана, а затем добавили ещё 16 порций. Сколько стало всего?',
+      a: ['48', '64', '80', '96'],
+      c: 2,
+      e: '4³ = 64 порции. Прибавляем 16: 64 + 16 = 80 порций.'
+    },
+    {
+      q: 'Чему равно значение выражения: 2² · 3²?',
+      a: ['12', '24', '36', '72'],
+      c: 2,
+      e: '2² = 4, 3² = 9. Умножаем: 4 · 9 = 36.'
+    }
+  ],
+  // 2. Юрта — Площадь и периметр (без числа пи и сложной алгебры)
+  [
+    {
+      q: 'Внутри юрты постелили прямоугольный ковёр длиной 6 м и шириной 4 м. Чему равна его площадь?',
+      a: ['10 м²', '20 м²', '24 м²', '48 м²'],
+      c: 2,
+      e: 'Площадь прямоугольника равна произведению длины и ширины: 6 · 4 = 24 м².'
+    },
+    {
+      q: 'Квадратная площадка перед юртой имеет сторону 7 м. Чему равен её периметр?',
+      a: ['14 м', '21 м', '28 м', '49 м'],
+      c: 2,
+      e: 'У квадрата 4 равные стороны: P = 4 · 7 = 28 м.'
+    },
+    {
+      q: 'Прямоугольный навес у юрты имеет длину 8 м и ширину 3 м. Найди его периметр.',
+      a: ['11 м', '19 м', '22 м', '24 м'],
+      c: 2,
+      e: 'Периметр прямоугольника: P = (8 + 3) · 2 = 11 · 2 = 22 м.'
+    },
+    {
+      q: 'Площадь прямоугольного пола в хозяйственной части равна 36 м², а длина — 9 м. Найди ширину.',
+      a: ['3 м', '4 м', '6 м', '27 м'],
+      c: 1,
+      e: 'Чтобы найти ширину, делим площадь на длину: 36 ÷ 9 = 4 м.'
+    },
+    {
+      q: 'Периметр квадратного ковра равен 24 м. Чему равна длина его стороны?',
+      a: ['4 м', '6 м', '8 м', '12 м'],
+      c: 1,
+      e: 'Делим периметр на 4 равные стороны: 24 ÷ 4 = 6 м.'
+    }
+  ],
+  // 3. Петроглифы — Объёмы (без плотности и перевода тонн)
+  [
+    {
+      q: 'Каменная плита с петроглифами имеет длину 4 м, ширину 3 м и толщину 2 м. Чему равен её объём?',
+      a: ['9 м³', '14 м³', '24 м³', '28 м³'],
+      c: 2,
+      e: 'Объём прямоугольного параллелепипеда: V = 4 · 3 · 2 = 24 м³.'
+    },
+    {
+      q: 'Каменный блок имеет форму куба с ребром 5 дм. Найди его объём.',
+      a: ['15 дм³', '25 дм³', '100 дм³', '125 дм³'],
+      c: 3,
+      e: 'Объём куба равен кубу его ребра: V = 5³ = 125 дм³.'
+    },
+    {
+      q: 'Ящик для хранения рисунков имеет длину 60 см, ширину 30 см и высоту 20 см. Чему равен его объём?',
+      a: ['1100 см³', '3600 см³', '18000 см³', '36000 см³'],
+      c: 3,
+      e: 'V = 60 · 30 · 20 = 1800 · 20 = 36000 см³.'
+    },
+    {
+      q: 'Объём кубического камня равен 64 см³. Чему равна длина его ребра?',
+      a: ['4 см', '8 см', '16 см', '32 см'],
+      c: 0,
+      e: '4 · 4 · 4 = 64, значит длина ребра куба равна 4 см.'
+    },
+    {
+      q: 'Плита имеет форму параллелепипеда объёмом 30 м³. Площадь её основания равна 10 м². Какова высота плиты?',
+      a: ['2 м', '3 м', '5 м', '20 м'],
+      c: 1,
+      e: 'Высота равна объёму, делённому на площадь основания: 30 ÷ 10 = 3 м.'
+    }
+  ],
+  // 4. Орнамент — Дроби и проценты (2 понятных этапа сортировки)
+  [
+    {
+      hint: 'Этап 1 из 2: расставь дроби от меньшей к большей.',
+      items: [
+        { label: '1/2', val: 0.5 },
+        { label: '1/4', val: 0.25 },
+        { label: '3/4', val: 0.75 },
+        { label: '1/8', val: 0.125 }
+      ],
+      e: 'По возрастанию: 1/8 (0,125) < 1/4 (0,25) < 1/2 (0,5) < 3/4 (0,75).'
+    },
+    {
+      hint: 'Этап 2 из 2: расположи проценты и доли от меньшего к большему.',
+      items: [
+        { label: '50%', val: 0.5 },
+        { label: '20%', val: 0.2 },
+        { label: '75%', val: 0.75 },
+        { label: '10%', val: 0.1 }
+      ],
+      e: 'По возрастанию: 10% < 20% < 50% < 75%.'
+    }
+  ],
+  // 5. Охота — Линейные уравнения (чёткие и понятные)
+  [
+    {
+      q: 'Реши уравнение: 2x + 6 = 16',
+      a: ['x = 3', 'x = 5', 'x = 10', 'x = 11'],
+      c: 1,
+      e: '2x = 16 − 6 → 2x = 10 → x = 5.'
+    },
+    {
+      q: 'Реши уравнение: 3x − 4 = 14',
+      a: ['x = 4', 'x = 6', 'x = 8', 'x = 18'],
+      c: 1,
+      e: '3x = 14 + 4 → 3x = 18 → x = 6.'
+    },
+    {
+      q: 'Охотник прошёл за 3 часа x км со скоростью 5 км/ч. Какое уравнение верно, если путь равен 15 км? Найди x.',
+      a: ['x = 3', 'x = 5', 'x = 12', 'x = 15'],
+      c: 3,
+      e: 'Путь равен произведению скорости на время: x = 5 · 3 = 15 км.'
+    },
+    {
+      q: 'Реши уравнение: 4x + 8 = 20',
+      a: ['x = 2', 'x = 3', 'x = 4', 'x = 7'],
+      c: 1,
+      e: '4x = 20 − 8 → 4x = 12 → x = 3.'
+    },
+    {
+      q: 'Реши уравнение: 5x − 10 = 25',
+      a: ['x = 3', 'x = 5', 'x = 7', 'x = 15'],
+      c: 2,
+      e: '5x = 25 + 10 → 5x = 35 → x = 7.'
+    }
+  ],
+  // 6. Курган — Пропорции (наглядные задачи)
+  [
+    {
+      q: '3 мешка зерна стоят 600 рублей. Сколько стоят 5 таких же мешков?',
+      a: ['800 ₽', '900 ₽', '1000 ₽', '1200 ₽'],
+      c: 2,
+      e: 'Один мешок стоит 600 ÷ 3 = 200 ₽. Пять мешков: 200 · 5 = 1000 ₽.'
+    },
+    {
+      q: '4 человека расчищают участок у кургана за 6 часов. За сколько часов ту же работу сделают 8 человек при той же скорости?',
+      a: ['2 часа', '3 часа', '4 часа', '12 часов'],
+      c: 1,
+      e: 'Людей стало в 2 раза больше (8 вместо 4), значит времени уйдёт в 2 раза меньше: 6 ÷ 2 = 3 часа.'
+    },
+    {
+      q: 'Реши пропорцию: 2 : 4 = x : 12. Чему равен x?',
+      a: ['x = 4', 'x = 6', 'x = 8', 'x = 24'],
+      c: 1,
+      e: 'Отношение 2 : 4 равно 1/2. Значит x в два раза меньше 12: x = 6.'
+    },
+    {
+      q: 'На 2 одинаковые повозки погрузили 14 мешков камня. Сколько мешков поместится на 6 таких повозок?',
+      a: ['28', '36', '42', '48'],
+      c: 2,
+      e: 'На одной повозке 14 ÷ 2 = 7 мешков. На шести повозках: 7 · 6 = 42 мешка.'
+    },
+    {
+      q: 'Из 6 кг муки пекут 18 лепёшек. Сколько лепёшек испекут из 4 кг муки?',
+      a: ['9', '10', '12', '14'],
+      c: 2,
+      e: 'Из 1 кг муки получается 18 ÷ 6 = 3 лепёшки. Из 4 кг: 3 · 4 = 12 лепёшек.'
+    }
+  ]
+];
+
+let state = {
+  completed: [],
+  score: 0,
+  correctCount: 0,
+  totalAttempts: 0
+};
+
+try {
+  const saved = JSON.parse(localStorage.getItem('khakMathState_v3') || 'null');
+  if (saved && Array.isArray(saved.completed)) {
+    state = {
+      completed: saved.completed.filter(n => Number.isInteger(n) && n >= 0 && n < 6),
+      score: Number(saved.score) || 0,
+      correctCount: Number(saved.correctCount) || 0,
+      totalAttempts: Number(saved.totalAttempts) || 0
+    };
+  }
+} catch (e) {}
+
+let idx = 0;
+let q = 0;
+let streak = 0;
+let timer = null;
+let countdownInterval = null;
+let answeredLock = false;
+let sortPicked = [];
+let huntChoice = null;
+
+function saveState() {
+  try {
+    localStorage.setItem('khakMathState_v3', JSON.stringify(state));
+  } catch (e) {}
+}
+
+function clearTimers() {
+  clearTimeout(timer);
+  clearInterval(countdownInterval);
+  timer = null;
+  countdownInterval = null;
+}
+
+function screen(id) {
+  clearTimers();
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function goMenu() {
+  screen('menu');
+}
+
+function showMap() {
+  renderMap();
+  screen('map');
+}
+
+function about() {
+  screen('info');
+}
+
+function exitGame() {
+  alert('Можно закрыть вкладку браузера. До встречи на земле Хакасии!');
+}
+
+function resetProgress() {
+  clearTimers();
+  state = { completed: [], score: 0, correctCount: 0, totalAttempts: 0 };
+  streak = 0;
+  saveState();
+  renderMap();
+  if (!document.getElementById('map').classList.contains('active')) {
+    screen('map');
+  }
+}
+
+function getAccuracy() {
+  if (state.totalAttempts === 0) return 0;
+  return Math.round((state.correctCount / state.totalAttempts) * 100);
+}
+
+function renderMap() {
+  document.getElementById('zones').innerHTML = games.map((g, i) => `
+    <button class="zone ${g.image} ${state.completed.includes(i) ? 'done' : ''}" onclick="startGame(${i})">
+      <strong>${i + 1}. ${g.name}</strong>
+      <span>${g.topic}</span>
+      <small>${g.sub}</small>
+    </button>
+  `).join('');
+
+  document.getElementById('progressText').textContent = `Пройдено: ${state.completed.length} / 6`;
+  document.getElementById('scoreText').textContent = `✦ Очки: ${state.score}`;
+  document.getElementById('accText').textContent = `Точность: ${getAccuracy()}%`;
+}
+
+function startGame(i) {
+  clearTimers();
+  idx = i;
+  q = 0;
+  streak = 0;
+  answeredLock = false;
+
+  document.getElementById('gameName').textContent = `${games[i].name} · ${games[i].topic}`;
+  document.getElementById('art').className = 'art-card ' + games[i].image;
+  document.getElementById('loreBox').textContent = games[i].lore;
+  document.getElementById('scoreHud').textContent = '✦ ' + state.score;
+
+  screen('play');
+
+  if (games[i].kind === 'sort') sortGame();
+  else if (games[i].kind === 'hunt') huntGame();
+  else questionGame();
+}
+
+function setFeedback(text) {
+  const fb = document.getElementById('feedback');
+  fb.textContent = text;
+}
+
+function questionGame() {
+  clearTimers();
+  answeredLock = false;
+  const totalQ = questions[idx].length;
+  const data = questions[idx][q];
+
+  document.getElementById('stepLabel').textContent = `Задание ${q + 1} из ${totalQ}`;
+  document.getElementById('task').textContent = data.q;
+  document.getElementById('answers').innerHTML = data.a.map((a, j) =>
+    `<button class="answer" onclick="answer(${j})">${a}</button>`
+  ).join('');
+  document.getElementById('extra').innerHTML = '';
+  setFeedback('');
+  document.getElementById('scoreHud').textContent = '✦ ' + state.score;
+
+  if (idx === 0) {
+    // Комфортный таймер: 30 -> 28 -> 26 -> 24 -> 22 сек
+    let secs = 30 - q * 2;
+    const hud = document.getElementById('timerHud');
+    hud.textContent = `⌛ ${secs} с`;
+
+    countdownInterval = setInterval(() => {
+      secs--;
+      if (secs > 0) {
+        hud.textContent = `⌛ ${secs} с`;
+      } else {
+        clearTimers();
+        hud.textContent = '⌛ 0 с';
+        if (!answeredLock && document.getElementById('play').classList.contains('active')) {
+          answeredLock = true;
+          streak = 0;
+          state.totalAttempts++;
+          saveState();
+          const btns = [...document.querySelectorAll('.answer')];
+          btns.forEach(b => b.disabled = true);
+          if (btns[data.c]) btns[data.c].classList.add('correct');
+          setFeedback('Время вышло! ' + data.e);
+          document.getElementById('extra').innerHTML =
+            `<button class="btn" style="margin-top:12px" onclick="nextQuestion()">Далее ⟶</button>`;
+        }
+      }
+    }, 1000);
+  } else {
+    document.getElementById('timerHud').textContent = '';
+  }
+}
+
+function answer(j) {
+  if (answeredLock) return;
+  answeredLock = true;
+  clearTimers();
+
+  const data = questions[idx][q];
+  const btns = [...document.querySelectorAll('.answer')];
+  btns.forEach(b => b.disabled = true);
+
+  state.totalAttempts++;
+  const ok = (j === data.c);
+
+  if (ok) {
+    state.correctCount++;
+    state.score += 15 + streak * 3;
+    streak++;
+    btns[j].classList.add('correct');
+    setFeedback(`Верно! ${data.e}${streak >= 3 ? ` 🔥 Серия ${streak}!` : ''}`);
+  } else {
+    streak = 0;
+    btns[j].classList.add('wrong');
+    btns[data.c].classList.add('correct');
+    setFeedback(`Не совсем так. ${data.e}`);
+  }
+
+  saveState();
+  document.getElementById('scoreHud').textContent = '✦ ' + state.score;
+  document.getElementById('extra').innerHTML =
+    `<button class="btn" style="margin-top:12px" onclick="nextQuestion()">${q + 1 < questions[idx].length ? 'Следующее задание ⟶' : 'Завершить испытание ✦'}</button>`;
+}
+
+function nextQuestion() {
+  q++;
+  if (q >= questions[idx].length) {
+    finishGame();
+  } else {
+    if (games[idx].kind === 'hunt') huntGame();
+    else questionGame();
+  }
+}
+
+/* ===== Игра 4: Орнамент (2 понятных этапа сортировки) ===== */
+function sortGame() {
+  clearTimers();
+  answeredLock = false;
+  document.getElementById('timerHud').textContent = '';
+
+  const levelData = questions[idx][q];
+  document.getElementById('stepLabel').textContent = `Этап ${q + 1} из ${questions[idx].length}`;
+  document.getElementById('task').textContent = levelData.hint;
+  document.getElementById('answers').innerHTML = '';
+  setFeedback('');
+
+  sortPicked = [];
+  const shuffled = [...levelData.items].sort(() => Math.random() - 0.5);
+
+  document.getElementById('extra').innerHTML = `
+    <div class="tile-row" id="tiles">
+      ${shuffled.map((item, i) =>
+        `<button class="tile" id="tile_${i}" onclick="pickFraction(${i}, '${item.label.replace(/'/g, "\'")}', ${item.val})">${item.label}</button>`
+      ).join('')}
+    </div>
+    <div class="picked-chain" id="picked">Нажимай на элементы по возрастанию...</div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <button class="btn" id="btnCheckSort" onclick="checkSort()" disabled>Проверить порядок</button>
+      <button class="btn" id="btnResetSort" onclick="resetSortRound()">Сбросить выбор</button>
+    </div>
+  `;
+}
+
+function pickFraction(tileIdx, label, val) {
+  if (answeredLock) return;
+  const btn = document.getElementById('tile_' + tileIdx);
+  if (!btn || btn.disabled) return;
+
+  btn.disabled = true;
+  sortPicked.push({ label, val });
+
+  document.getElementById('picked').textContent = sortPicked.map(x => x.label).join('  <  ');
+  if (sortPicked.length === questions[idx][q].items.length) {
+    document.getElementById('btnCheckSort').disabled = false;
+  }
+}
+
+function resetSortRound() {
+  if (answeredLock) return;
+  sortPicked = [];
+  document.querySelectorAll('#tiles .tile').forEach(b => b.disabled = false);
+  document.getElementById('picked').textContent = 'Нажимай на элементы по возрастанию...';
+  document.getElementById('btnCheckSort').disabled = true;
+}
+
+function checkSort() {
+  if (answeredLock || sortPicked.length < questions[idx][q].items.length) return;
+  answeredLock = true;
+  document.getElementById('btnCheckSort').disabled = true;
+  document.getElementById('btnResetSort').disabled = true;
+
+  state.totalAttempts++;
+  let ok = true;
+  for (let i = 1; i < sortPicked.length; i++) {
+    if (sortPicked[i].val < sortPicked[i - 1].val) {
+      ok = false;
+      break;
+    }
+  }
+
+  const levelData = questions[idx][q];
+  if (ok) {
+    state.correctCount++;
+    state.score += 20;
+    setFeedback('Отлично! ' + levelData.e);
+  } else {
+    setFeedback('Порядок не совпал. ' + levelData.e);
+  }
+
+  saveState();
+  document.getElementById('scoreHud').textContent = '✦ ' + state.score;
+
+  const nextBtn = document.createElement('button');
+  nextBtn.className = 'btn';
+  nextBtn.style.marginTop = '12px';
+  nextBtn.textContent = (q + 1 < questions[idx].length) ? 'Следующий этап ⟶' : 'Завершить испытание ✦';
+  nextBtn.onclick = () => {
+    q++;
+    if (q >= questions[idx].length) finishGame();
+    else sortGame();
+  };
+  document.getElementById('extra').appendChild(nextBtn);
+}
+
+/* ===== Игра 5: Охота ===== */
+function huntGame() {
+  clearTimers();
+  answeredLock = false;
+  huntChoice = null;
+  document.getElementById('timerHud').textContent = '';
+
+  const totalQ = questions[idx].length;
+  const target = questions[idx][q];
+
+  document.getElementById('stepLabel').textContent = `Цель ${q + 1} из ${totalQ}`;
+  document.getElementById('task').textContent = target.q + ' Выбери ответ и нажми на мишень!';
+  document.getElementById('answers').innerHTML = target.a.map((a, j) =>
+    `<button class="answer" onclick="huntPick(${j})">${a}</button>`
+  ).join('');
+  setFeedback('');
+  document.getElementById('extra').innerHTML = `
+    <div class="hunt-field">
+      <button class="target" id="huntTargetBtn" onclick="huntHit()" title="Выстрелить">🎯</button>
+    </div>
+  `;
+}
+
+function huntPick(j) {
+  if (answeredLock) return;
+  huntChoice = j;
+  const btns = [...document.querySelectorAll('.answer')];
+  btns.forEach((b, k) => b.classList.toggle('selected-hunt', k === j));
+  setFeedback('Прицел наведён! Нажми на мишень 🎯, чтобы сделать выстрел.');
+}
+
+function huntHit() {
+  if (answeredLock) return;
+  if (huntChoice === null) {
+    setFeedback('Сначала выбери один из вариантов ответа выше!');
+    return;
+  }
+
+  answeredLock = true;
+  state.totalAttempts++;
+  const target = questions[idx][q];
+  const btns = [...document.querySelectorAll('.answer')];
+  btns.forEach(b => b.disabled = true);
+
+  const ok = (huntChoice === target.c);
+  if (ok) {
+    state.correctCount++;
+    state.score += 18 + streak * 3;
+    streak++;
+    btns[huntChoice].classList.add('correct');
+    setFeedback(`Попадание! ${target.e}${streak >= 3 ? ` 🔥 Серия ${streak}!` : ''}`);
+  } else {
+    streak = 0;
+    btns[huntChoice].classList.add('wrong');
+    btns[target.c].classList.add('correct');
+    setFeedback(`Мимо! ${target.e}`);
+  }
+
+  saveState();
+  document.getElementById('scoreHud').textContent = '✦ ' + state.score;
+
+  const nextBtn = document.createElement('button');
+  nextBtn.className = 'btn';
+  nextBtn.style.marginTop = '12px';
+  nextBtn.textContent = (q + 1 < questions[idx].length) ? 'Следующая цель ⟶' : 'Завершить испытание ✦';
+  nextBtn.onclick = nextQuestion;
+  document.getElementById('extra').appendChild(nextBtn);
+}
+
+/* ===== Завершение локации и система концовок ===== */
+function finishGame() {
+  clearTimers();
+  if (!state.completed.includes(idx)) {
+    state.completed.push(idx);
+    saveState();
+  }
+
+  if (state.completed.length === 6) {
+    showFinalEnding();
+    return;
+  }
+
+  document.getElementById('stepLabel').textContent = `Пройдено локаций: ${state.completed.length} из 6`;
+  document.getElementById('task').textContent = `Испытание «${games[idx].name}» пройдено!`;
+  document.getElementById('answers').innerHTML = '';
+  setFeedback(`Твой общий счёт: ✦ ${state.score} очков. Осталось пройти локаций: ${6 - state.completed.length}.`);
+  document.getElementById('extra').innerHTML =
+    `<button class="btn" style="margin-top:12px" onclick="showMap()">Вернуться к карте путешествия ⟶</button>`;
+}
+
+function showFinalEnding() {
+  const acc = getAccuracy();
+  let mark = '✦';
+  let badge = '';
+  let title = '';
+  let desc = '';
+
+  if (acc >= 80 && state.score >= 340) {
+    mark = '👑';
+    badge = 'Концовка I · Хранитель мудрости степей';
+    title = 'Путь пройден блестяще';
+    desc = 'Ты уверенно справился со всеми шестью испытаниями, соединив точный счёт и уважение к культуре Хакасии. Старейшины отмечают твоё внимание и расчётливость — путешествие завершено на высшем уровне.';
+  } else if (acc >= 55) {
+    mark = '🏹';
+    badge = 'Концовка II · Следопыт земли хакасской';
+    title = 'Достойное путешествие';
+    desc = 'Все шесть локаций пройдены! Большинство задач решено верно, а пара ошибок лишь подскажет, на что обратить внимание при следующем прохождении.';
+  } else {
+    mark = '🔥';
+    badge = 'Концовка III · Путник у степного костра';
+    title = 'Маршрут завершён';
+    desc = 'Ты прошёл все шесть локаций и познакомился с культурой Хакасии. Если захочешь улучшить точность и открыть лучшую концовку, всегда можно сбросить путь и пройти задания ещё раз.';
+  }
+
+  document.getElementById('finalMark').textContent = mark;
+  document.getElementById('endingBadge').textContent = badge;
+  document.getElementById('finalTitle').textContent = title;
+  document.getElementById('finalText').textContent = desc;
+  document.getElementById('finalStats').innerHTML = `
+    <span>✦ Итоговый счёт: <strong>${state.score}</strong></span>
+    <span>🎯 Верных ответов: <strong>${state.correctCount} из ${state.totalAttempts} (${acc}%)</strong></span>
+  `;
+
+  screen('final');
+}
+</script>
+</body>
+</html>
